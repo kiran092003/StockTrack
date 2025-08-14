@@ -1,0 +1,16 @@
+<div *ngIf="product" class="popup">
+    <div class="name">
+      <span class="title">Name:</span>
+      <span class="na">{{ product.name }}</span>
+    </div>
+    <form action="" [formGroup]="profileForm" (ngSubmit)="updateQuantity()">
+      <div class="form-group">
+        <label for="quantity" >New Quantity:</label>
+        <input type="number" name="quantity" id="quantity" formControlName="quantity" min=0>
+      </div>
+      <div class="butn">
+        <button class="btn" style="margin-right: 5px;">Update</button>
+        <button (click)="onClose()" class="btn">Close</button>
+      </div>
+    </form>
+  </div>

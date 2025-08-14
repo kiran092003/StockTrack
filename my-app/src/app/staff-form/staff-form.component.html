@@ -1,0 +1,54 @@
+<form (ngSubmit)="user ? update() : Register()" #staffForm="ngForm">
+    <div class="inputs" [formGroup]="profileForm">
+        <div>
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" formControlName="name">
+            <span style="margin-left: 5px;color: red;" *ngIf="name?.invalid && (name?.dirty || name?.touched||staffForm.submitted)">*</span>
+        </div>
+        <div>
+            <label for="userpassword">Password</label>
+            <input type="password" name="userpassword" id="userpassword" formControlName="userpassword">
+            <span style="margin-left: 5px;color: red;" *ngIf="userpassword?.invalid && (userpassword?.dirty || userpassword?.touched||staffForm.submitted)">*</span>
+        </div>
+        <div>
+            <label for="userage">Age</label>
+            <input type="number" name="userage" id="userage" formControlName="userage">
+            <span style="margin-left: 5px;color: red;" *ngIf="userage?.invalid && (userage?.dirty || userage?.touched ||staffForm.submitted)">*</span>
+        </div>
+    </div>
+    <div>
+        <label for="state" style="color: #6bd29b; font-weight: 700;">State</label>
+        <div style="display: flex; align-items: center;">
+            <select name="state" #stat="ngModel" [(ngModel)]="state" required>
+                <option value="">Select State</option>
+                @for(state of States; track state) {
+                    <option [value]="state.value">{{state.label}}</option>
+                }
+            </select>
+            <span *ngIf="stat.invalid && (stat.touched||staffForm.submitted)" style="margin-left: 10px;color: red;">*</span>
+        </div>
+    </div>
+
+    <div class="radio-group">
+        <label>Gender:</label>
+        <label>
+            <input type="radio" #genderField="ngModel" name="gender" [(ngModel)]="gender" value="male" required> Male
+        </label>
+        <label>
+            <input type="radio" #genderField="ngModel" name="gender" [(ngModel)]="gender" value="female" required> Female
+        </label>
+        <span *ngIf="(genderField.touched || staffForm.submitted) && genderField.invalid" style="margin-left: 10px;color: red;">*</span>
+    </div>
+
+    <div class="checkbox-group">
+        <label>
+            <input type="checkbox" #check="ngModel" name="isMarried" [(ngModel)]="isMarried"> Married
+        </label>
+        <!-- <span *ngIf="check.invalid && check.touched" style="margin-left: 10px;color: red;">*</span> -->
+    </div>
+
+    <button [disabled]="staffForm.invalid" class="btn">{{ user ? 'Update' : 'Register' }}</button>
+    <div style="margin-top:10px;color: red; margin-left: 130px;">
+        <span *ngIf="msg !== ''">{{ msg }}</span>
+    </div>
+</form>

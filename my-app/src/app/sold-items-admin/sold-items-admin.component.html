@@ -1,0 +1,22 @@
+<app-header></app-header>
+<div class="inventory">
+    <div>
+        <h2>Sold Items</h2>
+    </div>
+    <div style="margin-right: 10px;">
+        <h2 >Total No of Items: {{length}}</h2>
+    </div>
+</div>
+<div class="conitainer">
+    @for(prod of products;track prod.id){
+        <div class="items">
+            <div class="item1">
+                <img src="{{prod.image}}" style="height: 120px; width: 120px; border-radius: 5px;">
+                <div class="item1-text">
+                    <span>Name: {{prod.name}}</span>
+                    <span>Quantity: {{prod.quantity}}</span>
+                </div>
+            </div>
+        </div>
+    }
+</div>

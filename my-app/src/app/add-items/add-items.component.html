@@ -1,0 +1,30 @@
+<app-header></app-header>
+
+<div class="container">
+    <div class="login-section">
+        <h1>Add Items</h1>
+        <form action="" [formGroup]="profileForm" (ngSubmit)="AddItems()">
+            <div class="inputs">
+                <div>
+                    <label for="name">Name</label>
+                    <input type="text" name="name" id="name" formControlName="name">
+                    <span style="margin-left: 5px;color: red;" *ngIf="name?.invalid && (name?.dirty || name?.touched)">*</span>
+                </div>
+                <div>
+                    <label for="Quantity">Quantity</label>
+                        <input type="number" name="Quantity" id="Quantity" formControlName="Quantity">
+                        <span style="margin-left: 5px;color: red; margin-top: 10px;" *ngIf="Quantity?.invalid && (Quantity?.dirty || Quantity?.touched)">*</span>
+                </div>
+                <div>
+                    <label for="ImageUrl">ImageUrl</label>
+                        <input type="text" name="ImageUrl" id="ImageUrl" formControlName="ImageUrl">
+                        <span style="margin-left: 5px;color: red; margin-top: 10px;" *ngIf="ImageUrl?.invalid && (ImageUrl?.dirty || ImageUrl?.touched)">*</span>
+                </div>
+            </div>
+            <button class="btn">Add Item</button>
+            <div style="margin-top:20px;color: red; margin-left: 130px;">
+                <span *ngIf="msg !== ''">{{ msg }}</span>
+            </div>
+        </form>
+    </div>
+</div>

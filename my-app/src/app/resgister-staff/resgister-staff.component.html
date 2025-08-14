@@ -1,0 +1,19 @@
+<div class="container">
+    <div class="login">
+        <div class="login-section">
+            <h1>Staff Sign Up</h1>
+            <app-staff-form></app-staff-form>
+        </div>
+        <div class="tabel-welcome">
+            <div *ngIf="showtabel; else welcomeMessage" class="tabel-section">
+              <app-tabel ></app-tabel>
+            </div>
+            <ng-template #welcomeMessage>
+              <div class="welcome-section">
+                <h1>Welcome Back!</h1>
+                <p>Please select one option to Continue.</p>
+              </div>
+            </ng-template>
+          </div>
+    </div>
+</div>

@@ -1,0 +1,224 @@
+/* General styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.login {
+    background-color: white;
+    width: 100%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 550px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    height: 600px;
+}
+.tabel-welcome{
+    padding: 10px;
+    background-color:#6bd29b;
+}
+
+.tabel-section {
+    background-color:#6bd29b;
+}
+.welcome-section {
+    background-color: #6bd29b; 
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 200px;
+}
+
+.welcome-section h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #fff;
+}
+
+.welcome-section p {
+    margin: 10px 0 0;
+    font-size: 16px;
+    color: #fff;
+}
+
+.login-section {
+    padding-right:40px;
+    padding-left: 40px;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.login-section h1 {
+    margin: 0 0 20px;
+    font-size: 32px;
+    color: #6bd29b;
+}
+
+.login-section label {
+    font-size: 16px;
+    color: #9b9999;
+    margin-bottom: 10px;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+}
+
+select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.btn {
+    width: 350px;
+    height: 45px;
+    background-color: #6bd29b;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+    margin-left: 50px;
+}
+
+.btn:hover {
+    background-color: #5abf8a;
+}
+
+.btn:active {
+    background-color: #4aa879;
+}
+
+.btn:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(107, 210, 155, 0.5);
+}
+
+.inputs div {
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.inputs label {
+    font-size: 16px;
+    color: #6bd29b;
+    margin-bottom: 4px;
+    display: block;
+    font-weight: bold;
+}
+
+.inputs input {
+    width: 400px;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inputs input:focus {
+    outline: none;
+    border-color: #6bd29b;
+    box-shadow: 0 0 5px rgba(107, 210, 155, 0.5);
+}
+
+.inputs input::placeholder {
+    color: #999;
+}
+
+.pass {
+    display: flex;
+    flex-direction: column;
+}
+
+.register {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-left: 110px;
+}
+
+.register p {
+    margin: 0;
+    display: inline;
+}
+
+.register a {
+    color: #007bff;
+    text-decoration: none;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+.register a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* Radio Button Styles */
+.radio-group {
+    margin-bottom: 6px;
+}
+
+.radio-group label {
+    font-size: 16px;
+    color: #6bd29b;
+    margin-right: 20px;
+    cursor: pointer;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+
+.checkbox-group label {
+    font-size: 16px;
+    color: #6bd29b;
+    margin-left: 8px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.checkbox-group input[type="checkbox"] {
+    cursor: pointer;
+    margin-right: 8px;
+}

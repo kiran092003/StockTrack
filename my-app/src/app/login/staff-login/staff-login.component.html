@@ -1,0 +1,33 @@
+<div class="container">
+    <div class="login">
+        <div class="welcome-section">
+            <h1>Welcome Back!</h1>
+            <p>Please enter valid deteils to Login.</p>
+        </div>
+        <div class="login-section">
+            <h1>Staff Login</h1>
+            <form action="" [formGroup]="profileForm" (ngSubmit)="confirmUserLogin()">
+                <div class="inputs">
+                    <div>
+                        <label for="username">username</label>
+                        <input type="text" name="username" id="username" formControlName="username">
+                        <span style="margin-left: 5px;color: red;" *ngIf="username?.invalid && (username?.dirty || username?.touched)">*</span>
+                    </div>
+                    <div>
+                        <label for="password">Password</label>
+                            <input type="password" name="password" id="password" formControlName="password">
+                            <span style="margin-left: 5px;color: red; margin-top: 10px;" *ngIf="password?.invalid && (password?.dirty || password?.touched)">*</span>
+                    </div>
+                </div>
+                <button class="btn">Login</button>
+                <div class="register">
+                    <p>Login to admin?</p>
+                    <a routerLink="/">Login</a>
+                </div>
+                <div style="margin-top:20px;color: red; margin-left: 150px;">
+                    <span *ngIf="msg !== ''">{{ msg }}</span>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

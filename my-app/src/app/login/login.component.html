@@ -1,0 +1,17 @@
+<div class="container">
+    <div class="login">
+        <div class="welcome-section">
+            <h1>Welcome Back!</h1>
+            <p>Please select one option to Continue.</p>
+        </div>
+        <div class="login-section">
+                <h1>Login</h1>
+            <label for="user">Who are you?</label>
+            <select name="user"  id="userType" (change)="onSelect($event)">
+                <option value="admin">Admin</option>
+                <option value="staff">Staff</option>
+            </select>
+            <button class="btn" type="button" (click)="onContinue()">Continue</button>
+        </div>
+    </div>
+</div>

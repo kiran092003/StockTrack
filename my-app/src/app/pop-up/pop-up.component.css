@@ -1,0 +1,63 @@
+.btn{
+    background-color: #6bd29b; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+h4{
+    color: #6bd29b;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+}
+.form-group label{
+    font-size: 16px;
+    color: #6bd29b; /* Match the green color theme */
+    margin-bottom: 8px; /* Add spacing between label and input */
+    display: block; /* Ensure labels are on their own line */
+    font-weight: bold; /* Make labels bold */
+}
+.form-group input{
+    width: 450px;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+input:focus {
+    outline: none;
+    border-color: #6bd29b; /* Green border on focus */
+    box-shadow: 0 0 5px rgba(107, 210, 155, 0.5); /* Subtle shadow on focus */
+}
+.name{
+    display: flex;
+    margin-bottom: 5px;
+}
+.title{
+    font-size: 16px;
+    color: #6bd29b; /* Match the green color theme */
+    margin-bottom: 8px; /* Add spacing between label and input */
+    display: block; /* Ensure labels are on their own line */
+    font-weight: bold;
+    margin-right: 5px;
+}   
+.na{
+    font-size: 16px;
+    margin-bottom: 8px; /* Add spacing between label and input */
+    display: block; /* Ensure labels are on their own line */
+    /* font-weight: bold; */
+    margin-right: 5px;
+}
+.butn{
+    display: flex;
+    margin-top: 10px;
+    justify-content: right; 
+    margin-right: 20px;
+}

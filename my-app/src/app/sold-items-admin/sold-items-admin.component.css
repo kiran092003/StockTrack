@@ -1,0 +1,46 @@
+.inventory{
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: space-between;
+}
+.inventory h2{
+    margin-left: 10px;
+    margin-top: 20px;
+    color: black;
+    font-size: 20px;
+}
+.conitainer{
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    padding: 10px;
+    border-radius: 5px; 
+    margin-top: 10px;
+}
+.item1{
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+   
+}
+.items{
+    background-color: #f9f9f9; 
+    display: flex;
+    align-items: center;
+    object-fit: cover;height: 120px;
+    margin-top: 10px;
+}
+.item1-text{
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+    gap: 15px;
+    color:#333;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 30px;
+}
+img{
+    margin-top: 30px;
+    border: 1px solid #eee; 
+}

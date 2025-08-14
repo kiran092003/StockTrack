@@ -1,0 +1,19 @@
+<div class="header_container">
+    <div class="logo">
+        <span>StockTrack</span>
+    </div>
+    <div class="links">
+            <a routerLink="/adminlogin/admin">Home</a>
+            <a routerLink="/adminlogin/about">About</a>
+            <a routerLink="/adminlogin/addItems">Add Items</a>
+            <a routerLink="/adminlogin/soldItemAdmin">Sold Items</a>
+            <div class="dropdown">
+                <a class="dropbtn">Admin</a>
+                <div class="dropdown-content">
+                    <a routerLink="/adminlogin/register-staff">Register New Staff</a>
+                    <a (click)="onLogout()">Logout</a>
+                </div>
+        </div>
+
+    </div>
+</div>

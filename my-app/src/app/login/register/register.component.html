@@ -1,0 +1,43 @@
+<div class="container">
+    <div class="login">
+        <div class="welcome-section">
+            <h1>Welcome Back!</h1>
+            <p>Please enter valid deteils to Login.</p>
+        </div>
+        <div class="login-section">
+            <h1>Admin Sign Up</h1>
+            <form action="" [formGroup]="profileForm" (ngSubmit)="confirmSignUp()">
+                <div class="inputs">
+                    <div>
+                        <label for="name">Name</label>
+                        <input type="text" name="name" id="name" formControlName="name">
+                        <span style="margin-left: 5px;color: red;" *ngIf="name?.invalid && (name?.dirty || name?.touched)">*</span>
+                    </div>
+                    <div>
+                        <label for="password">Password</label>
+                            <input type="password" name="password" id="password" formControlName="password">
+                            <span style="margin-left: 5px;color: red; margin-top: 10px;" *ngIf="password?.invalid && (password?.dirty || password?.touched)">*</span>
+                    </div>
+                    <div>
+                        <label for="confirmPassword">confirmPassword</label>
+                            <input type="password" name="confirmPassword" id="confirmPassword" formControlName="confirmPassword">
+                            <span style="margin-left: 5px;color: red; margin-top: 10px;" *ngIf="confirmPassword?.invalid && (confirmPassword?.dirty || confirmPassword?.touched)">*</span>
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                            <input type="email" name="email" id="email" formControlName="email">
+                            <span style="margin-left: 5px;color: red;" *ngIf="email?.invalid && (email?.dirty || email?.touched)">*</span>
+                    </div>
+                </div>
+                <button class="btn">Register</button>
+                <div class="register">
+                    <p>Have an account?</p>
+                    <a routerLink="/adminlogin">Login</a>
+                </div>
+                <div style="margin-top:10px;color: red; margin-left: 130px;">
+                    <span *ngIf="msg !== ''">{{ msg }}</span>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

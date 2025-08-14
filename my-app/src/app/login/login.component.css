@@ -1,0 +1,117 @@
+/* General styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.login {
+    background-color: white;
+    width: 100%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.welcome-section {
+    background-color: #6bd29b; 
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.welcome-section h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #fff;
+}
+
+.welcome-section p {
+    margin: 10px 0 0;
+    font-size: 16px;
+    color: #fff;
+}
+
+.login-section {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.login-section h1 {
+    margin: 0 0 20px;
+    font-size: 32px;
+    color: #6bd29b;
+}
+
+.login-section label {
+    font-size: 16px;
+    color: #9b9999;
+    margin-bottom: 10px;
+}
+
+.login-section select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+}
+
+.login-section select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.btn {
+    width: 350px;
+    height: 45px;
+    background-color: #6bd29b; 
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+    margin-left: 50px;
+}
+
+.btn:hover {
+    background-color: #5abf8a;
+}
+
+.btn:active {
+    background-color: #4aa879; 
+}
+
+.btn:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(107, 210, 155, 0.5);
+}
